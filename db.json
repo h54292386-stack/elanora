@@ -1,0 +1,1258 @@
+{
+  "users": [
+    {
+      "id": "b913",
+      "name": "hiba",
+      "email": "hiba12@gmail.com",
+      "password": "1234",
+      "cart": [],
+      "wishlist": [
+        "10"
+      ],
+      "orders": [
+        {
+          "orderId": "1764153331658",
+          "items": [
+            {
+              "id": "02",
+              "name": "Aurelia Classic Shoulder Bag",
+              "image": "https://i.pinimg.com/736x/44/b4/ac/44b4acefa5ef810df71c8580f6d19437.jpg",
+              "category": "Shoulder Bag",
+              "price": "15999",
+              "desc": "Timeless shoulder bag crafted with soft Italian leather.",
+              "rating": "4.8",
+              "qty": 1
+            }
+          ],
+          "totalAmount": 15999,
+          "paymentMethod": "cod",
+          "shippingInfo": {
+            "fullName": "hiba",
+            "phone": "1234567821",
+            "email": "hiba12@gmail.com",
+            "city": "calicat",
+            "address": "kkd",
+            "cardNumber": "",
+            "expiry": "",
+            "cvv": ""
+          },
+          "status": "cancelled",
+          "createdAt": "2025-11-26T10:35:31.658Z"
+        },
+        {
+          "orderId": "1764155249297",
+          "items": [
+            {
+              "id": "18",
+              "name": "Marquis Signature Sling",
+              "image": "https://i.pinimg.com/1200x/fe/a9/d8/fea9d83dc2a613aa637a1e83bdd8279f.jpg",
+              "category": "Sling Bag",
+              "price": "10999",
+              "desc": "Smooth leather sling with elegant gold logo branding.",
+              "rating": "4.7",
+              "quantity": 1
+            },
+            {
+              "id": "19",
+              "name": "Eclara Luxury Backpack",
+              "image": "https://i.pinimg.com/1200x/ae/57/28/ae5728a7b24253281d9e4647bde1fd2c.jpg",
+              "category": "Backpack",
+              "price": "16999",
+              "desc": "Luxury leather backpack with a sleek premium finish.",
+              "rating": "4.6",
+              "quantity": 1
+            }
+          ],
+          "totalAmount": 27998,
+          "paymentMethod": "cod",
+          "shippingInfo": {
+            "fullName": "hiba",
+            "phone": "1234567821",
+            "email": "hiba12@gmail.com",
+            "city": "calicat",
+            "address": "kkd",
+            "cardNumber": "",
+            "expiry": "",
+            "cvv": ""
+          },
+          "status": "shipping",
+          "createdAt": "2025-11-26T11:07:29.297Z"
+        },
+        {
+          "orderId": "1764213942898",
+          "items": [
+            {
+              "id": "02",
+              "name": "Aurelia Classic Shoulder Bag",
+              "image": "https://i.pinimg.com/736x/44/b4/ac/44b4acefa5ef810df71c8580f6d19437.jpg",
+              "category": "Shoulder Bag",
+              "price": "15999",
+              "desc": "Timeless shoulder bag crafted with soft Italian leather.",
+              "rating": "4.8",
+              "quantity": 2
+            }
+          ],
+          "totalAmount": 31998,
+          "paymentMethod": "cod",
+          "shippingInfo": {
+            "fullName": "hiba",
+            "phone": "1234567821",
+            "email": "hiba12@gmail.com",
+            "city": "calicat",
+            "address": "kkd",
+            "cardNumber": "",
+            "expiry": "",
+            "cvv": ""
+          },
+          "status": "delivered",
+          "createdAt": "2025-11-27T03:25:42.898Z"
+        },
+        {
+          "orderId": "1764235038173",
+          "items": [
+            {
+              "id": "14",
+              "name": "Celinea Woven Tote",
+              "image": "https://i.pinimg.com/1200x/b7/c6/5e/b7c65ef5e94424db1b4b5448f912238b.jpg",
+              "category": "Tote Bag",
+              "price": "14999",
+              "desc": "Hand-woven premium tote made with high-grade fibers.",
+              "rating": "4.8",
+              "quantity": 1
+            },
+            {
+              "id": "25",
+              "name": "StyleCast x Revolte",
+              "price": "9999",
+              "image": "https://i.pinimg.com/1200x/44/be/3e/44be3eaa29853481e635e47e6b504be2.jpg",
+              "category": "Backpack",
+              "desc": "Brown and beige solid core backpacks\nNon-padded ergonomic shoulder straps, has non-padded haul loop\n1 main compartment with buckle closure,\nNon-padded back\nWater Resistance: no",
+              "rating": "4.2",
+              "quantity": 2
+            }
+          ],
+          "totalAmount": 34997,
+          "paymentMethod": "cod",
+          "shippingInfo": {
+            "fullName": "hiba",
+            "phone": "1234567821",
+            "email": "hiba12@gmail.com",
+            "city": "calicat",
+            "address": "kkd",
+            "cardNumber": "",
+            "expiry": "",
+            "cvv": ""
+          },
+          "status": "delivered",
+          "createdAt": "2025-11-27T09:17:18.173Z"
+        },
+        {
+          "orderId": "1764243690914",
+          "items": [
+            {
+              "id": "10",
+              "name": "Nivara Pearl Clutch",
+              "image": "https://i.pinimg.com/736x/00/dc/ef/00dcef9bc149776c9d3af8be88d825fd.jpg",
+              "category": "Clutch",
+              "price": "14999",
+              "desc": "Hand-embellished pearl clutch for luxury events.",
+              "rating": "4.9",
+              "quantity": 1
+            }
+          ],
+          "totalAmount": 14999,
+          "paymentMethod": "cod",
+          "shippingInfo": {
+            "fullName": "hiba",
+            "phone": "1234567821",
+            "email": "hiba12@gmail.com",
+            "city": "calicat",
+            "address": "kkd",
+            "cardNumber": "",
+            "expiry": "",
+            "cvv": ""
+          },
+          "status": "shipping",
+          "createdAt": "2025-11-27T11:41:30.914Z"
+        }
+      ],
+      "status": "blocked",
+      "joinedDate": "2025-11-27T02:54:27.284Z"
+    },
+    {
+      "id": "0d18",
+      "name": "yedhu",
+      "email": "yedhu@gmail.com",
+      "password": "vvvvv",
+      "Wishlist": [],
+      "cart": [
+        {
+          "id": "02",
+          "name": "Aurelia Classic Shoulder Bag",
+          "image": "https://i.pinimg.com/736x/44/b4/ac/44b4acefa5ef810df71c8580f6d19437.jpg",
+          "category": "Shoulder Bag",
+          "price": "15999",
+          "desc": "Timeless shoulder bag crafted with soft Italian leather.",
+          "rating": "4.8",
+          "quantity": 4
+        }
+      ],
+      "wishlist": [
+        "02"
+      ],
+      "orders": [],
+      "status": "active",
+      "joinedDate": "2025-11-24T14:47:16.147Z"
+    },
+    {
+      "id": "e450",
+      "name": "safana",
+      "email": "safana@gmail.com",
+      "password": "bbbbb",
+      "Wishlist": [],
+      "cart": [
+        {
+          "id": "02",
+          "name": "Aurelia Classic Shoulder Bag",
+          "image": "https://i.pinimg.com/736x/44/b4/ac/44b4acefa5ef810df71c8580f6d19437.jpg",
+          "category": "Shoulder Bag",
+          "price": "15999",
+          "desc": "Timeless shoulder bag crafted with soft Italian leather.",
+          "rating": "4.8",
+          "quantity": 1
+        },
+        {
+          "id": "03",
+          "name": "Velora Premium Sling",
+          "image": "https://i.pinimg.com/736x/86/20/4e/86204e69af9019963695aa983b2f95e3.jpg",
+          "category": "Sling Bag",
+          "price": "8999",
+          "desc": "Lightweight luxury sling bag with a gold-plated strap.",
+          "rating": "4.6",
+          "quantity": 3
+        }
+      ],
+      "wishlist": [
+        "02",
+        "03"
+      ],
+      "orders": [],
+      "status": "active",
+      "joinedDate": "2025-11-24T14:47:16.147Z"
+    },
+    {
+      "id": "28ac",
+      "name": "risla",
+      "email": "risla@gmail.com",
+      "password": "vvvvv",
+      "cart": [
+        {
+          "id": "02",
+          "name": "Aurelia Classic Shoulder Bag",
+          "image": "https://i.pinimg.com/736x/44/b4/ac/44b4acefa5ef810df71c8580f6d19437.jpg",
+          "category": "Shoulder Bag",
+          "price": "15999",
+          "desc": "Timeless shoulder bag crafted with soft Italian leather.",
+          "rating": "4.8",
+          "quantity": 1
+        }
+      ],
+      "wishlist": [
+        "07"
+      ],
+      "orders": []
+    },
+    {
+      "id": "9a18",
+      "name": "ajnas",
+      "email": "ajnas@gmail.com",
+      "password": "aaaaa",
+      "cart": [
+        {
+          "id": "02",
+          "name": "Aurelia Classic Shoulder Bag",
+          "image": "https://i.pinimg.com/736x/44/b4/ac/44b4acefa5ef810df71c8580f6d19437.jpg",
+          "category": "Shoulder Bag",
+          "price": "15999",
+          "desc": "Timeless shoulder bag crafted with soft Italian leather.",
+          "rating": "4.8",
+          "quantity": 1
+        }
+      ],
+      "wishlist": [],
+      "orders": []
+    },
+    {
+      "id": "0d27",
+      "name": "sahla",
+      "email": "sahla@gmail.com",
+      "password": "sssss",
+      "cart": [
+        {
+          "id": "07",
+          "name": "Elora Signature Satchel",
+          "image": "https://i.pinimg.com/736x/fb/be/c6/fbbec69aacae9adbf15ed1a54ffae05e.jpg",
+          "category": "Satchel",
+          "price": "16999",
+          "desc": "Elegant satchel bag with structured premium finish.",
+          "rating": "4.7",
+          "quantity": 1
+        }
+      ],
+      "wishlist": [
+        "02",
+        "03"
+      ],
+      "orders": []
+    },
+    {
+      "id": "8f3f",
+      "name": "naja",
+      "email": "naja@gmail.com",
+      "password": "nnnnn",
+      "cart": [],
+      "orders": [
+        {
+          "orderId": "1763744699710",
+          "items": [
+            {
+              "id": "02",
+              "name": "Aurelia Classic Shoulder Bag",
+              "image": "https://i.pinimg.com/736x/44/b4/ac/44b4acefa5ef810df71c8580f6d19437.jpg",
+              "category": "Shoulder Bag",
+              "price": "15999",
+              "desc": "Timeless shoulder bag crafted with soft Italian leather.",
+              "rating": "4.8",
+              "quantity": 1
+            }
+          ],
+          "totalAmount": 15999,
+          "paymentMethod": "cod",
+          "shippingInfo": {
+            "fullName": "naja",
+            "phone": "12345678",
+            "email": "naja@gmail.com",
+            "city": "calicat",
+            "address": "kinfra",
+            "cardNumber": "",
+            "expiry": "",
+            "cvv": ""
+          },
+          "status": "delivered",
+          "createdAt": "2025-11-21T17:04:59.710Z"
+        },
+        {
+          "orderId": "1763745352701",
+          "items": [
+            {
+              "id": "10",
+              "name": "Nivara Pearl Clutch",
+              "image": "https://i.pinimg.com/736x/00/dc/ef/00dcef9bc149776c9d3af8be88d825fd.jpg",
+              "category": "Clutch",
+              "price": "14999",
+              "desc": "Hand-embellished pearl clutch for luxury events.",
+              "rating": "4.9",
+              "quantity": 1
+            }
+          ],
+          "totalAmount": 14999,
+          "paymentMethod": "cod",
+          "shippingInfo": {
+            "fullName": "naja",
+            "phone": "12345678",
+            "email": "naja@gmail.com",
+            "city": "calicat",
+            "address": "kinfra",
+            "cardNumber": "",
+            "expiry": "",
+            "cvv": ""
+          },
+          "status": "delivered",
+          "createdAt": "2025-11-21T17:15:52.701Z"
+        }
+      ],
+      "wishlist": [],
+      "status": "active",
+      "joinedDate": "2025-11-24T11:38:48.915Z"
+    },
+    {
+      "id": "5314",
+      "name": "nafila",
+      "email": "nafila@gmail.com",
+      "password": "ffffff",
+      "role": "user",
+      "cart": [],
+      "wishlist": [],
+      "orders": [
+        {
+          "orderId": "1763810700902",
+          "items": [
+            {
+              "id": "01",
+              "name": "Elanora Luxe Tote",
+              "image": "https://i.pinimg.com/1200x/a4/45/7d/a4457dd71219a7fb46d47edddcb523cd.jpg",
+              "category": "Tote Bag",
+              "price": "12999",
+              "desc": "A premium genuine leather tote with a minimalist luxury finish.",
+              "rating": "4.7",
+              "quantity": 1
+            }
+          ],
+          "totalAmount": 12999,
+          "paymentMethod": "cod",
+          "shippingInfo": {
+            "fullName": "naja",
+            "phone": "12345678",
+            "email": "naja@gmail.com",
+            "city": "calicat",
+            "address": "kinfra",
+            "cardNumber": "",
+            "expiry": "",
+            "cvv": ""
+          },
+          "status": "cancelled",
+          "createdAt": "2025-11-22T11:25:00.902Z"
+        }
+      ],
+      "status": "blocked",
+      "joinedDate": "2025-11-24T11:12:00.661Z"
+    },
+    {
+      "id": "5c6f",
+      "name": "shibil",
+      "email": "shibil@gmail.com",
+      "password": "shibi12",
+      "role": "user",
+      "cart": [],
+      "wishlist": [],
+      "orders": [
+        {
+          "orderId": "1763960498871",
+          "items": [
+            {
+              "id": "03",
+              "name": "Velora Premium Sling",
+              "image": "https://i.pinimg.com/736x/86/20/4e/86204e69af9019963695aa983b2f95e3.jpg",
+              "category": "Sling Bag",
+              "price": "8999",
+              "desc": "Lightweight luxury sling bag with a gold-plated strap.",
+              "rating": "4.6",
+              "quantity": 1
+            },
+            {
+              "id": "06",
+              "name": "Ravena Quilted Leather Bag",
+              "image": "https://i.pinimg.com/1200x/f7/c5/4d/f7c54de4e3c7dd373805fdf6d5f0fcc1.jpg",
+              "category": "Quilted Bag",
+              "price": "17999",
+              "desc": "Handcrafted quilted leather with a signature diamond pattern.",
+              "rating": "4.8",
+              "quantity": 1
+            },
+            {
+              "id": "07",
+              "name": "Elora Signature Satchel",
+              "image": "https://i.pinimg.com/736x/fb/be/c6/fbbec69aacae9adbf15ed1a54ffae05e.jpg",
+              "category": "Satchel",
+              "price": "16999",
+              "desc": "Elegant satchel bag with structured premium finish.",
+              "rating": "4.7",
+              "quantity": 1
+            },
+            {
+              "id": "08",
+              "name": "Luminé Luxe Bucket Bag",
+              "image": "https://i.pinimg.com/1200x/54/90/ae/5490aeb94281500326d8c995adc1f429.jpg",
+              "category": "Bucket Bag",
+              "price": "13999",
+              "desc": "Soft leather bucket bag with premium drawstring design.",
+              "rating": "4.6",
+              "quantity": 1
+            },
+            {
+              "id": "11",
+              "name": "Seraphina Box Bag",
+              "image": "https://i.pinimg.com/736x/6e/f7/4c/6ef74c09a08dc3604bccc3875134a7d9.jpg",
+              "category": "Box Bag",
+              "price": "12999",
+              "desc": "Chic box design with metallic detailing for a bold look.",
+              "rating": "4.6",
+              "quantity": 1
+            },
+            {
+              "id": "12",
+              "name": "Valoria Premium Hobo Bag",
+              "image": "https://i.pinimg.com/1200x/df/f3/d8/dff3d89dfbc0ef9d278f28f9314acc3a.jpg",
+              "category": "Hobo Bag",
+              "price": "15999",
+              "desc": "Relaxed-shape bag crafted with buttery soft leather.",
+              "rating": "4.7",
+              "quantity": 1
+            },
+            {
+              "id": "13",
+              "name": "Rosetta Luxury Handheld",
+              "image": "https://i.pinimg.com/736x/2b/2c/e8/2b2ce8442c0003cffff0dd3e98ac7394.jpg",
+              "category": "Handheld Bag",
+              "price": "13999",
+              "desc": "Small luxury handbag perfect for brunch and outings.",
+              "rating": "4.5",
+              "quantity": 1
+            },
+            {
+              "id": "16",
+              "name": "Aurora Luxe Messenger",
+              "image": "https://i.pinimg.com/736x/62/a3/cb/62a3cb6d4c99d788193d305300c4bf58.jpg",
+              "category": "Messenger Bag",
+              "price": "12999",
+              "desc": "Spacious premium messenger bag for modern women.",
+              "rating": "4.6",
+              "quantity": 1
+            },
+            {
+              "id": "19",
+              "name": "Eclara Luxury Backpack",
+              "image": "https://i.pinimg.com/1200x/ae/57/28/ae5728a7b24253281d9e4647bde1fd2c.jpg",
+              "category": "Backpack",
+              "price": "16999",
+              "desc": "Luxury leather backpack with a sleek premium finish.",
+              "rating": "4.6",
+              "quantity": 1
+            }
+          ],
+          "totalAmount": 130991,
+          "paymentMethod": "cod",
+          "shippingInfo": {
+            "fullName": "shibil",
+            "phone": "12345678",
+            "email": "shibil@gmail.com",
+            "city": "calicat",
+            "address": "kinfra",
+            "cardNumber": "",
+            "expiry": "",
+            "cvv": ""
+          },
+          "status": "delivered",
+          "createdAt": "2025-11-24T05:01:38.871Z"
+        }
+      ]
+    },
+    {
+      "id": "1741",
+      "name": "hamna",
+      "email": "hamna@gmail.com",
+      "password": "hhhhhhh",
+      "role": "user",
+      "cart": [],
+      "wishlist": []
+    },
+    {
+      "id": "650a",
+      "name": "anfas",
+      "email": "anfas@gmail.com",
+      "password": "aaaaaaa",
+      "role": "user",
+      "cart": [],
+      "wishlist": [],
+      "orders": [
+        {
+          "orderId": "1764136345424",
+          "items": [
+            {
+              "id": "08",
+              "name": "Luminé Luxe Bucket Bag",
+              "image": "https://i.pinimg.com/1200x/54/90/ae/5490aeb94281500326d8c995adc1f429.jpg",
+              "category": "Bucket Bag",
+              "price": "13999",
+              "desc": "Soft leather bucket bag with premium drawstring design.",
+              "rating": "4.6",
+              "quantity": 1
+            },
+            {
+              "id": "05",
+              "name": "Ophelia Evening Clutch",
+              "image": "https://i.pinimg.com/1200x/25/5a/fb/255afbf43df43d2af7f13ab66aba339e.jpg",
+              "category": "Clutch",
+              "price": "11999",
+              "desc": "Luxury metallic clutch perfect for night events and parties.",
+              "rating": "4.9",
+              "quantity": 1
+            },
+            {
+              "id": "32",
+              "name": "Pearl Bag",
+              "price": "159999",
+              "image": "https://i.pinimg.com/1200x/fa/08/84/fa0884877b91512fc6c0a5a2205dcc5c.jpg",
+              "category": "Clutch",
+              "desc": "The Pearl Bag is an Objet d'Art with a clasp-open top and a gold oblong handle. ",
+              "rating": "4.9",
+              "quantity": 1
+            },
+            {
+              "id": "18",
+              "name": "Marquis Signature Sling",
+              "image": "https://i.pinimg.com/1200x/fe/a9/d8/fea9d83dc2a613aa637a1e83bdd8279f.jpg",
+              "category": "Sling Bag",
+              "price": "10999",
+              "desc": "Smooth leather sling with elegant gold logo branding.",
+              "rating": "4.7",
+              "quantity": 1
+            }
+          ],
+          "totalAmount": 196996,
+          "paymentMethod": "cod",
+          "shippingInfo": {
+            "fullName": "anfas",
+            "phone": "12345678",
+            "email": "anfas@gmail.com",
+            "city": "calicat",
+            "address": "kakkanchary",
+            "cardNumber": "",
+            "expiry": "",
+            "cvv": ""
+          },
+          "status": "delivered",
+          "createdAt": "2025-11-26T05:52:25.424Z"
+        }
+      ]
+    },
+    {
+      "id": "c12a",
+      "name": "sadiq",
+      "email": "sadiq@gmail.com",
+      "password": "ssssss",
+      "role": "user",
+      "cart": [
+        {
+          "id": "10",
+          "name": "Nivara Pearl Clutch",
+          "image": "https://i.pinimg.com/736x/00/dc/ef/00dcef9bc149776c9d3af8be88d825fd.jpg",
+          "category": "Clutch",
+          "price": "14999",
+          "desc": "Hand-embellished pearl clutch for luxury events.",
+          "rating": "4.9",
+          "quantity": 1
+        },
+        {
+          "id": "30",
+          "name": "CORSICA",
+          "price": "88999",
+          "image": "https://i.pinimg.com/736x/ae/c3/6b/aec36bbfe1d2309254393ba8c3e26ee8.jpg",
+          "category": "Handheld Bag",
+          "desc": "Chain Decoration Product Description Color White Details Chain Magnetic ",
+          "rating": "4.6",
+          "quantity": 1
+        }
+      ],
+      "wishlist": [
+        "02",
+        "03"
+      ],
+      "orders": [
+        {
+          "orderId": "1764142005698",
+          "items": [
+            {
+              "id": "26",
+              "name": "Japanese Style Fashion Letter Print Durable",
+              "price": "10999",
+              "image": "https://i.pinimg.com/736x/e5/30/09/e53009f5367620c25f73294eb2c9af03.jpg",
+              "category": "Crossbody Bag",
+              "desc": " It is marketed as a fashion accessory suitable for students and general use. ",
+              "rating": "4.7",
+              "quantity": 1
+            },
+            {
+              "id": "28",
+              "name": "Vintage Nylon Messenger Bag ",
+              "price": "12999",
+              "image": "https://i.pinimg.com/1200x/e1/71/47/e171470be8b94620c2a5b506f6ed5fb3.jpg",
+              "category": "Messenger Bag",
+              "desc": "Large Capacity Unisex Crossbody Satchel for School Travel Commute\" and \"Men's Messenger Bag .",
+              "rating": "4.5",
+              "quantity": 1
+            }
+          ],
+          "totalAmount": 23998,
+          "paymentMethod": "cod",
+          "shippingInfo": {
+            "fullName": "sadiq",
+            "phone": "12345678",
+            "email": "sadiq@gmail.com",
+            "city": "calicat",
+            "address": "pallikal",
+            "cardNumber": "",
+            "expiry": "",
+            "cvv": ""
+          },
+          "status": "delivered",
+          "createdAt": "2025-11-26T07:26:45.698Z"
+        },
+        {
+          "orderId": "1764143007741",
+          "items": [
+            {
+              "id": "14",
+              "name": "Celinea Woven Tote",
+              "image": "https://i.pinimg.com/1200x/b7/c6/5e/b7c65ef5e94424db1b4b5448f912238b.jpg",
+              "category": "Tote Bag",
+              "price": "14999",
+              "desc": "Hand-woven premium tote made with high-grade fibers.",
+              "rating": "4.8",
+              "quantity": 1
+            }
+          ],
+          "totalAmount": 14999,
+          "paymentMethod": "cod",
+          "shippingInfo": {
+            "fullName": "sadiq",
+            "phone": "12345678",
+            "email": "sadiq@gmail.com",
+            "city": "calicat",
+            "address": "pallikal",
+            "cardNumber": "",
+            "expiry": "",
+            "cvv": ""
+          },
+          "status": "delivered",
+          "createdAt": "2025-11-26T07:43:27.741Z"
+        }
+      ]
+    },
+    {
+      "id": "8427",
+      "name": "dora",
+      "email": "dora@gmail.com",
+      "password": "12345678",
+      "role": "user",
+      "cart": [],
+      "wishlist": []
+    },
+    {
+      "id": "f3c1",
+      "name": "sina",
+      "email": "sina@gmail.com",
+      "password": "sssss",
+      "role": "user",
+      "cart": [],
+      "wishlist": [],
+      "orders": [
+        {
+          "orderId": "1764182498201",
+          "items": [
+            {
+              "id": "07",
+              "name": "Elora Signature Satchel",
+              "image": "https://i.pinimg.com/736x/fb/be/c6/fbbec69aacae9adbf15ed1a54ffae05e.jpg",
+              "category": "Satchel",
+              "price": "16999",
+              "desc": "Elegant satchel bag with structured premium finish.",
+              "rating": "4.7",
+              "quantity": 1
+            },
+            {
+              "id": "14",
+              "name": "Celinea Woven Tote",
+              "image": "https://i.pinimg.com/1200x/b7/c6/5e/b7c65ef5e94424db1b4b5448f912238b.jpg",
+              "category": "Tote Bag",
+              "price": "14999",
+              "desc": "Hand-woven premium tote made with high-grade fibers.",
+              "rating": "4.8",
+              "quantity": 1
+            },
+            {
+              "id": "13",
+              "name": "Rosetta Luxury Handheld",
+              "image": "https://i.pinimg.com/736x/2b/2c/e8/2b2ce8442c0003cffff0dd3e98ac7394.jpg",
+              "category": "Handheld Bag",
+              "price": "13999",
+              "desc": "Small luxury handbag perfect for brunch and outings.",
+              "rating": "4.5",
+              "quantity": 1
+            }
+          ],
+          "totalAmount": 45997,
+          "paymentMethod": "cod",
+          "shippingInfo": {
+            "fullName": "sina",
+            "phone": "1234567821",
+            "email": "sina@gmail.com",
+            "city": "calicat",
+            "address": "kkd",
+            "cardNumber": "",
+            "expiry": "",
+            "cvv": ""
+          },
+          "status": "delivered",
+          "createdAt": "2025-11-26T18:41:38.201Z"
+        },
+        {
+          "orderId": "1764182839442",
+          "items": [
+            {
+              "id": "18",
+              "name": "Marquis Signature Sling",
+              "image": "https://i.pinimg.com/1200x/fe/a9/d8/fea9d83dc2a613aa637a1e83bdd8279f.jpg",
+              "category": "Sling Bag",
+              "price": "10999",
+              "desc": "Smooth leather sling with elegant gold logo branding.",
+              "rating": "4.7",
+              "quantity": 1
+            }
+          ],
+          "totalAmount": 10999,
+          "paymentMethod": "cod",
+          "shippingInfo": {
+            "fullName": "sina",
+            "phone": "1234567821",
+            "email": "sina@gmail.com",
+            "city": "calicat",
+            "address": "kkd",
+            "cardNumber": "",
+            "expiry": "",
+            "cvv": ""
+          },
+          "status": "cancelled",
+          "createdAt": "2025-11-26T18:47:19.442Z"
+        },
+        {
+          "orderId": "1764182891664",
+          "items": [
+            {
+              "id": "18",
+              "name": "Marquis Signature Sling",
+              "image": "https://i.pinimg.com/1200x/fe/a9/d8/fea9d83dc2a613aa637a1e83bdd8279f.jpg",
+              "category": "Sling Bag",
+              "price": "10999",
+              "desc": "Smooth leather sling with elegant gold logo branding.",
+              "rating": "4.7",
+              "quantity": 1
+            }
+          ],
+          "totalAmount": 10999,
+          "paymentMethod": "cod",
+          "shippingInfo": {
+            "fullName": "sina",
+            "phone": "1234567821",
+            "email": "sina@gmail.com",
+            "city": "calicat",
+            "address": "kkd",
+            "cardNumber": "",
+            "expiry": "",
+            "cvv": ""
+          },
+          "status": "shipping",
+          "createdAt": "2025-11-26T18:48:11.664Z"
+        }
+      ]
+    },
+    {
+      "id": "e480",
+      "name": "noor",
+      "email": "noor@gmail.com",
+      "password": "nnnnnn",
+      "role": "user",
+      "cart": [],
+      "wishlist": [],
+      "orders": [
+        {
+          "orderId": "1764239932566",
+          "items": [
+            {
+              "id": "01",
+              "name": "Elanora Luxe Tote",
+              "image": "https://i.pinimg.com/1200x/a4/45/7d/a4457dd71219a7fb46d47edddcb523cd.jpg",
+              "category": "Tote Bag",
+              "price": "14000",
+              "desc": "A premium genuine leather tote with a minimalist luxury finish.",
+              "rating": "4.7",
+              "quantity": 1
+            },
+            {
+              "id": "11",
+              "name": "Seraphina Box Bag",
+              "image": "https://i.pinimg.com/736x/6e/f7/4c/6ef74c09a08dc3604bccc3875134a7d9.jpg",
+              "category": "Box Bag",
+              "price": "12999",
+              "desc": "Chic box design with metallic detailing for a bold look.",
+              "rating": "4.6",
+              "quantity": 1
+            }
+          ],
+          "totalAmount": 26999,
+          "paymentMethod": "cod",
+          "shippingInfo": {
+            "fullName": "noor",
+            "phone": "1234567821",
+            "email": "noor@gmail.com",
+            "city": "calicat",
+            "address": "kkd",
+            "cardNumber": "",
+            "expiry": "",
+            "cvv": ""
+          },
+          "status": "cancelled",
+          "createdAt": "2025-11-27T10:38:52.566Z"
+        },
+        {
+          "orderId": "1764239989443",
+          "items": [
+            {
+              "id": "11",
+              "name": "Seraphina Box Bag",
+              "image": "https://i.pinimg.com/736x/6e/f7/4c/6ef74c09a08dc3604bccc3875134a7d9.jpg",
+              "category": "Box Bag",
+              "price": "12999",
+              "desc": "Chic box design with metallic detailing for a bold look.",
+              "rating": "4.6",
+              "quantity": 1
+            },
+            {
+              "id": "26",
+              "name": "Japanese Style Fashion Letter Print Durable",
+              "price": "10999",
+              "image": "https://i.pinimg.com/736x/e5/30/09/e53009f5367620c25f73294eb2c9af03.jpg",
+              "category": "Crossbody Bag",
+              "desc": " It is marketed as a fashion accessory suitable for students and general use. ",
+              "rating": "4.7",
+              "quantity": 1
+            }
+          ],
+          "totalAmount": 23998,
+          "paymentMethod": "cod",
+          "shippingInfo": {
+            "fullName": "noor",
+            "phone": "1234567821",
+            "email": "noor@gmail.com",
+            "city": "calicat",
+            "address": "kkd",
+            "cardNumber": "",
+            "expiry": "",
+            "cvv": ""
+          },
+          "status": "pending",
+          "createdAt": "2025-11-27T10:39:49.443Z"
+        }
+      ]
+    },
+    {
+      "id": "c164",
+      "name": "malu",
+      "email": "malu@gmail.com",
+      "password": "mmmm",
+      "role": "user",
+      "cart": [],
+      "wishlist": []
+    },
+    {
+      "id": "3d4c",
+      "name": "zii",
+      "email": "zii@gmail.com",
+      "password": "iiiii",
+      "role": "user",
+      "cart": [],
+      "wishlist": []
+    }
+  ],
+  "admin": [
+    {
+      "id": "1",
+      "name": "Admin",
+      "email": "admin@gmail.com",
+      "password": "admin0987",
+      "role": "admin",
+      "cart": [],
+      "wishlist": []
+    }
+  ],
+  "products": [
+    {
+      "id": "01",
+      "name": "Elanora Luxe Tote",
+      "image": "https://i.pinimg.com/1200x/a4/45/7d/a4457dd71219a7fb46d47edddcb523cd.jpg",
+      "category": "Tote Bag",
+      "price": "14000",
+      "desc": "A premium genuine leather tote with a minimalist luxury finish.",
+      "rating": "4.7"
+    },
+    {
+      "id": "02",
+      "name": "Aurelia Classic Shoulder Bag",
+      "image": "https://i.pinimg.com/736x/44/b4/ac/44b4acefa5ef810df71c8580f6d19437.jpg",
+      "category": "Shoulder Bag",
+      "price": "15999",
+      "desc": "Timeless shoulder bag crafted with soft Italian leather.",
+      "rating": "4.8"
+    },
+    {
+      "id": "03",
+      "name": "Velora Premium Sling",
+      "image": "https://i.pinimg.com/736x/86/20/4e/86204e69af9019963695aa983b2f95e3.jpg",
+      "category": "Sling Bag",
+      "price": "8999",
+      "desc": "Lightweight luxury sling bag with a gold-plated strap.",
+      "rating": "4.6"
+    },
+    {
+      "id": "04",
+      "name": "Marbella Mini Crossbody",
+      "image": "https://i.pinimg.com/1200x/51/d4/8b/51d48b8a848150f6839c3760316c3f02.jpg",
+      "category": "Crossbody Bag",
+      "price": "9999",
+      "desc": "Compact crossbody designed for elegance and daily use.",
+      "rating": "4.5"
+    },
+    {
+      "id": "05",
+      "name": "Ophelia Evening Clutch",
+      "image": "https://i.pinimg.com/1200x/25/5a/fb/255afbf43df43d2af7f13ab66aba339e.jpg",
+      "category": "Clutch",
+      "price": "11999",
+      "desc": "Luxury metallic clutch perfect for night events and parties.",
+      "rating": "4.9"
+    },
+    {
+      "id": "06",
+      "name": "Ravena Quilted Leather Bag",
+      "image": "https://i.pinimg.com/1200x/f7/c5/4d/f7c54de4e3c7dd373805fdf6d5f0fcc1.jpg",
+      "category": "Quilted Bag",
+      "price": "17999",
+      "desc": "Handcrafted quilted leather with a signature diamond pattern.",
+      "rating": "4.8"
+    },
+    {
+      "id": "07",
+      "name": "Elora Signature Satchel",
+      "image": "https://i.pinimg.com/736x/fb/be/c6/fbbec69aacae9adbf15ed1a54ffae05e.jpg",
+      "category": "Satchel",
+      "price": "16999",
+      "desc": "Elegant satchel bag with structured premium finish.",
+      "rating": "4.7"
+    },
+    {
+      "id": "08",
+      "name": "Luminé Luxe Bucket Bag",
+      "image": "https://i.pinimg.com/1200x/54/90/ae/5490aeb94281500326d8c995adc1f429.jpg",
+      "category": "Bucket Bag",
+      "price": "13999",
+      "desc": "Soft leather bucket bag with premium drawstring design.",
+      "rating": "4.6"
+    },
+    {
+      "id": "09",
+      "name": "Astra Croc-Texture Tote",
+      "image": "https://i.pinimg.com/736x/22/6c/8d/226c8d3e43be2fab02b50cd4563d12d9.jpg",
+      "category": "Tote Bag",
+      "price": "18999",
+      "desc": "Croc-pattern luxury tote with a modern high-gloss finish.",
+      "rating": "4.9"
+    },
+    {
+      "id": "10",
+      "name": "Nivara Pearl Clutch",
+      "image": "https://i.pinimg.com/736x/00/dc/ef/00dcef9bc149776c9d3af8be88d825fd.jpg",
+      "category": "Clutch",
+      "price": "14999",
+      "desc": "Hand-embellished pearl clutch for luxury events.",
+      "rating": "4.9"
+    },
+    {
+      "id": "11",
+      "name": "Seraphina Box Bag",
+      "image": "https://i.pinimg.com/736x/6e/f7/4c/6ef74c09a08dc3604bccc3875134a7d9.jpg",
+      "category": "Box Bag",
+      "price": "12999",
+      "desc": "Chic box design with metallic detailing for a bold look.",
+      "rating": "4.6"
+    },
+    {
+      "id": "12",
+      "name": "Valoria Premium Hobo Bag",
+      "image": "https://i.pinimg.com/1200x/df/f3/d8/dff3d89dfbc0ef9d278f28f9314acc3a.jpg",
+      "category": "Hobo Bag",
+      "price": "15999",
+      "desc": "Relaxed-shape bag crafted with buttery soft leather.",
+      "rating": "4.7"
+    },
+    {
+      "id": "13",
+      "name": "Rosetta Luxury Handheld",
+      "image": "https://i.pinimg.com/736x/2b/2c/e8/2b2ce8442c0003cffff0dd3e98ac7394.jpg",
+      "category": "Handheld Bag",
+      "price": "13999",
+      "desc": "Small luxury handbag perfect for brunch and outings.",
+      "rating": "4.5"
+    },
+    {
+      "id": "14",
+      "name": "Celinea Woven Tote",
+      "image": "https://i.pinimg.com/1200x/b7/c6/5e/b7c65ef5e94424db1b4b5448f912238b.jpg",
+      "category": "Tote Bag",
+      "price": "14999",
+      "desc": "Hand-woven premium tote made with high-grade fibers.",
+      "rating": "4.8"
+    },
+    {
+      "id": "15",
+      "name": "Evelyn Metal-Chain Shoulder Bag",
+      "image": "https://i.pinimg.com/1200x/c4/43/c9/c443c9d46a624bbdbae357e4b547cde1.jpg",
+      "category": "Shoulder Bag",
+      "price": "17999",
+      "desc": "Iconic chain-strap luxury bag with soft matte leather.",
+      "rating": "4.8"
+    },
+    {
+      "id": "16",
+      "name": "Aurora Luxe Messenger",
+      "image": "https://i.pinimg.com/736x/62/a3/cb/62a3cb6d4c99d788193d305300c4bf58.jpg",
+      "category": "Messenger Bag",
+      "price": "12999",
+      "desc": "Spacious premium messenger bag for modern women.",
+      "rating": "4.6"
+    },
+    {
+      "id": "17",
+      "name": "Velina Party Crossbody",
+      "image": "https://i.pinimg.com/1200x/6a/63/ed/6a63ededbeeffe9f7c9399d438ce48aa.jpg",
+      "category": "Crossbody Bag",
+      "price": "8999",
+      "desc": "Compact sparkly crossbody perfect for party nights.",
+      "rating": "4.5"
+    },
+    {
+      "id": "18",
+      "name": "Marquis Signature Sling",
+      "image": "https://i.pinimg.com/1200x/fe/a9/d8/fea9d83dc2a613aa637a1e83bdd8279f.jpg",
+      "category": "Sling Bag",
+      "price": "10999",
+      "desc": "Smooth leather sling with elegant gold logo branding.",
+      "rating": "4.7"
+    },
+    {
+      "id": "19",
+      "name": "Eclara Luxury Backpack",
+      "image": "https://i.pinimg.com/1200x/ae/57/28/ae5728a7b24253281d9e4647bde1fd2c.jpg",
+      "category": "Backpack",
+      "price": "16999",
+      "desc": "Luxury leather backpack with a sleek premium finish.",
+      "rating": "4.6"
+    },
+    {
+      "id": "20",
+      "name": "Zafira Diamond Mini Bag",
+      "image": "https://i.pinimg.com/1200x/d1/9b/01/d19b01e077e9a88f368d9c35b8d32081.jpg",
+      "category": "Mini Bag",
+      "price": "11999",
+      "desc": "Highly stylish mini handbag with diamond-cut design.",
+      "rating": "4.9"
+    },
+    {
+      "id": "21",
+      "name": "Jacquemus Le Bambino Leather mini bag",
+      "price": "72900",
+      "image": "https://i.pinimg.com/1200x/cc/dc/16/ccdc16a9d89d847052eb32a0c96877e1.jpg",
+      "category": "Mini Bag",
+      "desc": " smooth calf leather and features a padded top handle, a magnetic flap tab closure, and the signature gold-tone branded plaque.",
+      "rating": "4.9"
+    },
+    {
+      "id": "22",
+      "name": "Mini classic handbag",
+      "price": "487300",
+      "image": "https://i.pinimg.com/736x/3b/7a/0c/3b7a0c44aada8a39a41c06f74f94471f.jpg",
+      "category": "Mini Bag",
+      "desc": "materials like lambskin and features the iconic quilted pattern, the interlocking CC logo, a chain-link strap, and a flap closure.",
+      "rating": "5"
+    },
+    {
+      "id": "23",
+      "name": "Pikka Backpack",
+      "price": "12999",
+      "image": "https://i.pinimg.com/1200x/99/26/90/99269054504b7abed6d6c932f9b2d131.jpg",
+      "category": "Backpack",
+      "desc": "The material is nylon crinkle, and it is water-repellent. It features a \"loop system\" that is \"trinkets-friendly",
+      "rating": "4.2"
+    },
+    {
+      "id": "24",
+      "name": " Von Holzhausen Backpack",
+      "price": "14999",
+      "image": "https://i.pinimg.com/1200x/d6/99/f9/d699f9cc29a1f0acfd1f26d5a50dda9e.jpg",
+      "category": "Backpack",
+      "desc": "It has a sleek design with a top flap closure and adjustable straps. Made by von Holzhausen\n",
+      "rating": "4.6"
+    },
+    {
+      "id": "25",
+      "name": "StyleCast x Revolte",
+      "price": "9999",
+      "image": "https://i.pinimg.com/1200x/44/be/3e/44be3eaa29853481e635e47e6b504be2.jpg",
+      "category": "Backpack",
+      "desc": "Brown and beige solid core backpacks\nNon-padded ergonomic shoulder straps, has non-padded haul loop\n1 main compartment with buckle closure,\nNon-padded back\nWater Resistance: no",
+      "rating": "4.2"
+    },
+    {
+      "id": "26",
+      "name": "Japanese Style Fashion Letter Print Durable",
+      "price": "10999",
+      "image": "https://i.pinimg.com/736x/e5/30/09/e53009f5367620c25f73294eb2c9af03.jpg",
+      "category": "Crossbody Bag",
+      "desc": " It is marketed as a fashion accessory suitable for students and general use. ",
+      "rating": "4.7"
+    },
+    {
+      "id": "27",
+      "name": "Oldenburg Small Messenger",
+      "price": "15999",
+      "image": "https://i.pinimg.com/1200x/53/4d/0e/534d0e290b0a0f735b4e5d88ebb028e6.jpg",
+      "category": "Messenger Bag",
+      "desc": "Crafted from the strongest and finest materials, this bag is designed to withstand what you throw its way and what life throws your way.",
+      "rating": "4.6"
+    },
+    {
+      "id": "28",
+      "name": "Vintage Nylon Messenger Bag ",
+      "price": "12999",
+      "image": "https://i.pinimg.com/1200x/e1/71/47/e171470be8b94620c2a5b506f6ed5fb3.jpg",
+      "category": "Messenger Bag",
+      "desc": "Large Capacity Unisex Crossbody Satchel for School Travel Commute\" and \"Men's Messenger Bag .",
+      "rating": "4.5"
+    },
+    {
+      "id": "29",
+      "name": "Knoté - Brown",
+      "price": "55999",
+      "image": "https://i.pinimg.com/1200x/00/27/b7/0027b720f25104d1a644700ed3b6c260.jpg",
+      "category": "Hobo Bag",
+      "desc": " crafted from luxurious soft-grain cowhide leather, designed to be effortlessly chic and versatile. ",
+      "rating": "4.7"
+    },
+    {
+      "id": "30",
+      "name": "CORSICA",
+      "price": "88999",
+      "image": "https://i.pinimg.com/736x/ae/c3/6b/aec36bbfe1d2309254393ba8c3e26ee8.jpg",
+      "category": "Handheld Bag",
+      "desc": "Chain Decoration Product Description Color White Details Chain Magnetic ",
+      "rating": "4.6"
+    },
+    {
+      "id": "31",
+      "name": "VERAFIED",
+      "price": "49999",
+      "image": "https://i.pinimg.com/736x/b3/f3/7b/b3f37bc009908312621781deb1105f19.jpg",
+      "category": "Clutch",
+      "desc": "Cow leather exterior with textile lining. Made in China. Open top. One main compartment. Interior slip pocket. Gold-tone metal cinched closure.",
+      "rating": "4.8"
+    },
+    {
+      "id": "32",
+      "name": "Pearl Bag",
+      "price": "159999",
+      "image": "https://i.pinimg.com/1200x/fa/08/84/fa0884877b91512fc6c0a5a2205dcc5c.jpg",
+      "category": "Clutch",
+      "desc": "The Pearl Bag is an Objet d'Art with a clasp-open top and a gold oblong handle. ",
+      "rating": "4.9"
+    }
+  ]
+}
